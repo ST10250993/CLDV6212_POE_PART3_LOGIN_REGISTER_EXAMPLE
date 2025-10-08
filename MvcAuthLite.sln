@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MvcAuthLite", "MvcAuthLite\MvcAuthLite.csproj", "{A1986272-FC48-4312-A56D-5DCD93827F22}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A1986272-FC48-4312-A56D-5DCD93827F22}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1986272-FC48-4312-A56D-5DCD93827F22}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1986272-FC48-4312-A56D-5DCD93827F22}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1986272-FC48-4312-A56D-5DCD93827F22}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B75D0A62-2F5A-484D-A4BF-968064EE33ED}
+	EndGlobalSection
+EndGlobal
